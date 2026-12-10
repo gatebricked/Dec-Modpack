@@ -1,0 +1,13 @@
+name = "Mace's Origins"
+filename = "maces-origins-updated-2-fabric-1.0.2+mc26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HAm8Lm3M/versions/ZnJcCB4V/maces-origins-updated-2-fabric-1.0.2%2Bmc26.3.jar"
+hash-format = "sha512"
+hash = "e54035837acd4bebccc4ef5237e584236e2e9bbebbf821f16d584d8f884005913aaa6c05336aee7b2949a8cef5c46b7b611720d2720de8e436074a0fe91ac326"
+
+[update]
+[update.modrinth]
+mod-id = "HAm8Lm3M"
+version = "ZnJcCB4V"

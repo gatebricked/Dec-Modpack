@@ -1,0 +1,13 @@
+name = "Codxlib"
+filename = "codxlib-1.6.1-fabric+26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c1911ed38eed1f824809d2f38798342da5ee81ba"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8893340
+project-id = 1633207

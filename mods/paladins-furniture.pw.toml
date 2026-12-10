@@ -1,0 +1,13 @@
+name = "Paladin's Furniture"
+filename = "paladin-furniture-mod-1.5.1-fabric-mc26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "16a169dce0c42fdc87abd7eadda70126cb39f1ff"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9485514
+project-id = 663141

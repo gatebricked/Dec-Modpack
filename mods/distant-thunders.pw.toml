@@ -1,0 +1,13 @@
+name = "Distant thunders"
+filename = "distantthunders-mc26.3-fabric-1.5.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/cY4e8fDt/versions/7RaAlAWa/distantthunders-mc26.3-fabric-1.5.2.jar"
+hash-format = "sha512"
+hash = "8715a5a331b5eff9ffbb03e52e15e95577054109413411281c68dabde1bed1ba7bc32fe301dd2f1ed6ef07dfdc57affb686bc5b6175ecfe0a21f37155263432d"
+
+[update]
+[update.modrinth]
+mod-id = "cY4e8fDt"
+version = "7RaAlAWa"

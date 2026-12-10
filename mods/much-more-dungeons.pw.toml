@@ -1,0 +1,13 @@
+name = "Much More Dungeons"
+filename = "muchmoredungeons-fabric-26.3-2.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1e8fc442a283517dc8f32500fe46132e3dc65edb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10006775
+project-id = 1499714

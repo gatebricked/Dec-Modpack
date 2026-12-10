@@ -1,0 +1,13 @@
+name = "Custom Portals"
+filename = "CustomPortals-4.1.0+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/38pHU3u5/versions/ajGIdU6a/CustomPortals-4.1.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "86559d946964d8e19a849b90d51cc7237870830179d4b732e9ce408fcff4a15ee5215f9b1b47a987f77d62878014f71beb4673bc95254babc5acab4d852aa719"
+
+[update]
+[update.modrinth]
+mod-id = "38pHU3u5"
+version = "ajGIdU6a"

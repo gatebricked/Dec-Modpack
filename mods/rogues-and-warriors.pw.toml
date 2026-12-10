@@ -1,0 +1,13 @@
+name = "Rogues & Warriors (RPG Series)"
+filename = "rogues-fabric-3.1.4.1+26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fcb674bec4ed02a7f28c711818c27c9b4c074447"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9110999
+project-id = 1048409

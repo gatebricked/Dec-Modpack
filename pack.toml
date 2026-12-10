@@ -1,0 +1,13 @@
+name = "Dec"
+author = "scl"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "1ff8eb5e0070abd3a5d066926a10d2e6a38d00469f89c2a0ec3562f659b544b1"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"

@@ -1,0 +1,13 @@
+name = "Dungeons and Taverns"
+filename = "dungeons-and-taverns-6.2.0-Fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "217ef7708dfb5c32f10021ddde2dd723c1ed2cbe"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9688517
+project-id = 853794

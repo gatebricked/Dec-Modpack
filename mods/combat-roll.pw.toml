@@ -1,0 +1,13 @@
+name = "Combat Roll [Fabric & Forge]"
+filename = "combat_roll-fabric-3.0.1+26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "11bffd00fdb4b819589d6cbda6d5fa9521274036"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8906551
+project-id = 678036

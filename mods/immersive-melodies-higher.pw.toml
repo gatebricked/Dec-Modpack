@@ -1,0 +1,13 @@
+name = "Immersive Melodies Higher"
+filename = "immersive_melodies-1.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e0f3537a9376cf8ec17c97bd082948f7ba03c9a4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9321193
+project-id = 1633901

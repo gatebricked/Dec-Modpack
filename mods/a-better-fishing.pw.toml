@@ -1,0 +1,13 @@
+name = "A Better Fishing"
+filename = "better_fishing-1.1-fabric-26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3a2a0c2e02a2c6481d11f41c894323e963d7e02a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9601271
+project-id = 1599175

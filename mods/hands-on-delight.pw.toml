@@ -1,0 +1,13 @@
+name = "Hands-On Delight"
+filename = "handson_delight-fabric-26.3-1.7.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "41d956a21451155374ea59445b4ce04278e58663"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9846910
+project-id = 1790221

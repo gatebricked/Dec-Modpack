@@ -1,0 +1,13 @@
+name = "Howling Werewolf"
+filename = "howlingwerewolf-1.6.0-fabric-26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b353bdd57c2f709d52ade3a3a5016a8c4a1e469a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9868747
+project-id = 1672944
