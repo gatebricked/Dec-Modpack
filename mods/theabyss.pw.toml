@@ -1,0 +1,13 @@
+name = "The Abyss: The First Light"
+filename = "theabyss-fabric-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c10a0e495bfe61738266b91fd2da65f41bfea19b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9809261
+project-id = 440647

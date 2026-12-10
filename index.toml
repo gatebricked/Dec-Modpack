@@ -5,6 +5,10 @@ file = ".nojekyll"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "mods/abyss-hud-fix-1.0.0.jar"
+hash = "ed75ca66f24a6b34a4f3f2c3aa156f879a5cfd7097851898abc0b87298917279"
+
+[[files]]
 file = "mods/ambient-creatures.pw.toml"
 hash = "d668ddacdf22d49500265764503b43893ebfdbc5a4b390253dec29392e86cdd3"
 metafile = true
@@ -132,11 +136,6 @@ metafile = true
 [[files]]
 file = "mods/diegesis.pw.toml"
 hash = "8c050f83a1fc61e38f711aca948393afca92c3376123556f271090c7d87f15f1"
-metafile = true
-
-[[files]]
-file = "mods/distant-thunders.pw.toml"
-hash = "7941f30962a30b3f16c22cb4124e9960c4354067b84bb06f989bf829d1550de8"
 metafile = true
 
 [[files]]
@@ -372,6 +371,11 @@ metafile = true
 [[files]]
 file = "mods/structure-pool-api.pw.toml"
 hash = "fd729c18aec07621d1d031df33afc5890e61e4e067891afdeb5e4f7656a685f2"
+metafile = true
+
+[[files]]
+file = "mods/theabyss.pw.toml"
+hash = "6e001507dae500b18d597552bace8a3cb7f3a6323108b3b476bbb3a899d155d5"
 metafile = true
 
 [[files]]
