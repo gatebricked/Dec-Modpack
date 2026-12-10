@@ -1,0 +1,13 @@
+name = "SecurityCraft (Fabric)"
+filename = "26.3-SecurityCraft-fabric-V0.7.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "31ef16eae46e932c98fc54dfd57c5a14917592fc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9950083
+project-id = 1615498

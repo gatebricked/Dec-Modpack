@@ -310,6 +310,11 @@ hash = "b9161ab29e9485469ce2ab82ecde15c292378eb327783ba036769ff5867cb7f1"
 metafile = true
 
 [[files]]
+file = "mods/securitycraft-fabric.pw.toml"
+hash = "48db2da0a25df10489776ffcd8f11708b4cc8a1d14a5ba3eee47d4fbe90a082a"
+metafile = true
+
+[[files]]
 file = "mods/shogi.pw.toml"
 hash = "1c009d6d339c7ac246eee7290d8db77bc0b2377e751ef73a1a5e1379ee999208"
 metafile = true
