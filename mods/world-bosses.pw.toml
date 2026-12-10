@@ -1,0 +1,13 @@
+name = "World Bosses"
+filename = "world-bosses-fabric-26.3-2.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "da9d6a0342358397227694d155c86134fd270a83"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9984319
+project-id = 1545677

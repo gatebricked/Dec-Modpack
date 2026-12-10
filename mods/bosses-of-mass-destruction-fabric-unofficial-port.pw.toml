@@ -1,0 +1,13 @@
+name = "Bosses of Mass Destruction [Fabric] (Unofficial Port)"
+filename = "bosses-of-mass-destruction-1.10.1-mc26.3-port.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "01474f504ea633511263f4e8aae062870e05c768"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9677207
+project-id = 1813751

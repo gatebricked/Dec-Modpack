@@ -70,8 +70,18 @@ hash = "7412c982b4fb5331fdceec4edc1d26746e4c62fbda5bad1f8789ed5e27d7adbb"
 metafile = true
 
 [[files]]
+file = "mods/bosses-of-mass-destruction-fabric-unofficial-port.pw.toml"
+hash = "5f5110def77b1bafdcc0f4c6082e512304adb65bd3bb68d471ff5d43cbad9695"
+metafile = true
+
+[[files]]
 file = "mods/bundle-api.pw.toml"
 hash = "93ab1fcd2d66e66a530fbd4061ceec1e4c12e8024d25c45f2c9f559c0747f808"
+metafile = true
+
+[[files]]
+file = "mods/cardinal-components-api.pw.toml"
+hash = "e8188474f919c306604474c3c4598b6ba32c264d32ae844ab58430cbf56e9582"
 metafile = true
 
 [[files]]
@@ -372,6 +382,11 @@ metafile = true
 [[files]]
 file = "mods/wizards.pw.toml"
 hash = "b867ee615484c70ac24ff333d37b13f6c6f990fe6c20d39e5fd551f5dc8238b6"
+metafile = true
+
+[[files]]
+file = "mods/world-bosses.pw.toml"
+hash = "7c118b0567875315231c58e52bf63bd26c1ff561dadd6764c9dbe0b825b168a3"
 metafile = true
 
 [[files]]

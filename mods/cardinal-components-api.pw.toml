@@ -1,0 +1,13 @@
+name = "Cardinal Components API"
+filename = "cardinal-components-api-8.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f80ae84a80411a3548137f86a510d343f6266a17"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9658738
+project-id = 318449
