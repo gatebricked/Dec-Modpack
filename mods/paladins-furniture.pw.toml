@@ -1,13 +1,13 @@
-name = "Paladin's Furniture"
+name = "Paladin's Furniture Mod"
 filename = "paladin-furniture-mod-1.5.1-fabric-mc26.3.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "16a169dce0c42fdc87abd7eadda70126cb39f1ff"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/SISz7Qd3/versions/k8TeTGpa/paladin-furniture-mod-1.5.1-fabric-mc26.3.jar"
+hash-format = "sha512"
+hash = "75a386e44ab5a6751f789eecdcc0125d216b30328d3c273f797f09a3e57797e7e6652dd8071b91b282c8d569d1ddca5f454b2896260ec5f2eb18db7d3ca92ddc"
 
 [update]
-[update.curseforge]
-file-id = 9485514
-project-id = 663141
+[update.modrinth]
+mod-id = "SISz7Qd3"
+version = "k8TeTGpa"

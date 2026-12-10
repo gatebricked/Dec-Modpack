@@ -5,11 +5,6 @@ file = ".nojekyll"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "mods/a-better-fishing.pw.toml"
-hash = "19787c5e63db122a1c30cce899f0857030bcc7fb378b18428c7254605eb8d756"
-metafile = true
-
-[[files]]
 file = "mods/ambient-creatures.pw.toml"
 hash = "d668ddacdf22d49500265764503b43893ebfdbc5a4b390253dec29392e86cdd3"
 metafile = true
@@ -57,6 +52,11 @@ metafile = true
 [[files]]
 file = "mods/better-combat-by-daedelus.pw.toml"
 hash = "47947d58f46260288bbb43e1bf16664f40b8595cd4226d9b029be3bc7b1754f3"
+metafile = true
+
+[[files]]
+file = "mods/better-fishing-system.pw.toml"
+hash = "f212b4c857b039242819cdb671967249a244d8ed3f689a977947ac88153a73ea"
 metafile = true
 
 [[files]]
@@ -131,7 +131,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "16c6b96a81ea05dea5af30244d1f700f25427d7162e69d52a63a57b6fc2decd5"
+hash = "de2e449e1257069f5b9570c66c52e30767b498c5722971a9f75a057794114d03"
 metafile = true
 
 [[files]]
@@ -256,7 +256,7 @@ metafile = true
 
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
-hash = "1380c121aad130782111a81b7f4fe6030961a6671b977a9154d8c62a88cc6cc8"
+hash = "353e7e6605f04764a8fc7f18d7e1833ffd23301f23509a85482654f467fb696f"
 metafile = true
 
 [[files]]
@@ -271,12 +271,12 @@ metafile = true
 
 [[files]]
 file = "mods/paladins-furniture.pw.toml"
-hash = "20d33e2db1047ff3f0a266bd52fa957473525acb80452efd4d974aaa42b51be8"
+hash = "033ce4b467ee1d19447dfd636a90d0751bc955be6b954325ed0cd5c9b219c841"
 metafile = true
 
 [[files]]
 file = "mods/player-animation-library.pw.toml"
-hash = "1c9ff791b8dbc31b92d8fc8b9e77db953db1bb519a709f7c2aff8972b9fbf3ac"
+hash = "e1d10aeadc208dbfa1522e6b1de7e9cbfac45091acad2522b712c4ab5952bd25"
 metafile = true
 
 [[files]]
@@ -371,7 +371,7 @@ metafile = true
 
 [[files]]
 file = "mods/worldweaver.pw.toml"
-hash = "91fbb5e6e48e4d56a7e4ba2f20231e7923b14f19f5802e835e20e2735b1794b8"
+hash = "440b39919d97d7cd51ed7dd5120df18756a96bc6b1772f64e1f5de6d29fe760e"
 metafile = true
 
 [[files]]
@@ -380,6 +380,6 @@ hash = "a83a9b56f6a1987dfe63e55772689d7267d2bdbcc310c3d033da69da1135a356"
 metafile = true
 
 [[files]]
-file = "mods/yyzsbackpack.pw.toml"
-hash = "711a9858ef3f320015c1ce43855c35f240c4ddbaca90bf54a6cd505e3cb33159"
+file = "mods/yyzs-backpack.pw.toml"
+hash = "a3855f623555e53748388df9a206f2ecdec7adff556dc4881a75d252ec3dbd80"
 metafile = true
