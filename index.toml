@@ -199,11 +199,6 @@ hash = "4802bb9921c9599ec9087a01d208dad1a42b88792d56fd81435693efbf720e02"
 metafile = true
 
 [[files]]
-file = "mods/hands-on-vanilla.pw.toml"
-hash = "c1f20d5e314d2d049640868b81fd0942f379d75a03178a7bb667b7f52b3294f1"
-metafile = true
-
-[[files]]
 file = "mods/howling-werewolf.pw.toml"
 hash = "7a4d8d0812cfcfd55ce36502c2df1437e284563716c502844d1954719803c1f3"
 metafile = true
