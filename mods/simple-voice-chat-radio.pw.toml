@@ -1,0 +1,13 @@
+name = "Simple Voice Chat Radio"
+filename = "SVC-Radio-2.2.2-26.3.fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3a547df2133e3fe6bcd61b51cb50620582aa0254"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9411733
+project-id = 892966

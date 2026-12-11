@@ -1,0 +1,13 @@
+name = "Hands-On Vanilla"
+filename = "handson_vanilla-fabric-26.3-1.2.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "34ec69cb1746778655ca59e30c7b1a0ed356aaba"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10180146
+project-id = 1809623

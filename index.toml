@@ -44,6 +44,11 @@ hash = "a777f49cbc9a8659829b567c69c4b6785b44493f23745fcaf1728d0bb4be31e0"
 metafile = true
 
 [[files]]
+file = "mods/automobility-unofficial-port.pw.toml"
+hash = "b33f6ef18e1f81fee17826edf13ff6f89d02ca5ac0763d88095472db5ea10629"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "65d1efcdda59c568a5bda1bc203304a0ead86116cebfe2a63b04559e7649ae9d"
 metafile = true
@@ -135,7 +140,7 @@ metafile = true
 
 [[files]]
 file = "mods/diegesis.pw.toml"
-hash = "8c050f83a1fc61e38f711aca948393afca92c3376123556f271090c7d87f15f1"
+hash = "67c6fb98b26dad532cd43c324cf7acf70595704f9477507293ddc6f5273d372a"
 metafile = true
 
 [[files]]
@@ -191,6 +196,11 @@ metafile = true
 [[files]]
 file = "mods/hands-on-delight.pw.toml"
 hash = "4802bb9921c9599ec9087a01d208dad1a42b88792d56fd81435693efbf720e02"
+metafile = true
+
+[[files]]
+file = "mods/hands-on-vanilla.pw.toml"
+hash = "c1f20d5e314d2d049640868b81fd0942f379d75a03178a7bb667b7f52b3294f1"
 metafile = true
 
 [[files]]
@@ -336,6 +346,11 @@ metafile = true
 [[files]]
 file = "mods/shogi.pw.toml"
 hash = "1c009d6d339c7ac246eee7290d8db77bc0b2377e751ef73a1a5e1379ee999208"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat-radio.pw.toml"
+hash = "b989df427a11ae8c11a05ac1496e150d506be48ba47dfaaea8e68649fcc79922"
 metafile = true
 
 [[files]]
