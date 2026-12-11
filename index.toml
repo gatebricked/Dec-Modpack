@@ -329,6 +329,11 @@ hash = "22c3293cef5594878e72420d31caa7aee7b5203c737cb05e9eb10c5fa67e33e1"
 metafile = true
 
 [[files]]
+file = "mods/sculk-radio.pw.toml"
+hash = "40d2d023a9b87b241bd03c828e50370bba9cd9e936be8a5481a7f63a223fffe8"
+metafile = true
+
+[[files]]
 file = "mods/searchables.pw.toml"
 hash = "b9161ab29e9485469ce2ab82ecde15c292378eb327783ba036769ff5867cb7f1"
 metafile = true
@@ -341,11 +346,6 @@ metafile = true
 [[files]]
 file = "mods/shogi.pw.toml"
 hash = "1c009d6d339c7ac246eee7290d8db77bc0b2377e751ef73a1a5e1379ee999208"
-metafile = true
-
-[[files]]
-file = "mods/simple-voice-chat-radio.pw.toml"
-hash = "b989df427a11ae8c11a05ac1496e150d506be48ba47dfaaea8e68649fcc79922"
 metafile = true
 
 [[files]]

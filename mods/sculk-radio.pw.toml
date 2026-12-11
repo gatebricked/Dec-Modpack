@@ -1,0 +1,13 @@
+name = "Sculk Radio"
+filename = "SculkRadio-1.0.1+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1FDHPRcr/versions/RG7cd85V/SculkRadio-1.0.1%2B26.3.jar"
+hash-format = "sha512"
+hash = "10893a80f2e001dd70ca9a6baf977cad17aa2655249ebf9c94b0371675bebedbc5f3f0d27f9a16ce8b57f151051a51cbe058a1570603dab2ba6ad172bf1e4eeb"
+
+[update]
+[update.modrinth]
+mod-id = "1FDHPRcr"
+version = "RG7cd85V"
