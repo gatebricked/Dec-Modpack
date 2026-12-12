@@ -1,13 +1,13 @@
 name = "Diegesis"
-filename = "diegesis-fabric-26.3-1.0.0-beta.23.jar"
+filename = "diegesis-fabric-26.3-1.0.0-beta.21.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a34ffcb0a58a85560db9dcf3bd8d987d33a3ab28"
+hash = "03b680c125e50f969051926eb720405bf1a18397"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10180066
+file-id = 9953148
 project-id = 1790227

@@ -140,7 +140,7 @@ metafile = true
 
 [[files]]
 file = "mods/diegesis.pw.toml"
-hash = "67c6fb98b26dad532cd43c324cf7acf70595704f9477507293ddc6f5273d372a"
+hash = "8c050f83a1fc61e38f711aca948393afca92c3376123556f271090c7d87f15f1"
 metafile = true
 
 [[files]]
