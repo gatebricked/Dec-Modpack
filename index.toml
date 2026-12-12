@@ -94,11 +94,6 @@ hash = "e8188474f919c306604474c3c4598b6ba32c264d32ae844ab58430cbf56e9582"
 metafile = true
 
 [[files]]
-file = "mods/cicada.pw.toml"
-hash = "18dc6188ee3855de5eeab03c459f8095aad2cb7847a722c0da78e76bcc958a16"
-metafile = true
-
-[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "87e6ee2940d55a8d8f4ccd7dc8ff2a31f434e9acbeb5b50244107bc6d38bae30"
 metafile = true
@@ -141,11 +136,6 @@ metafile = true
 [[files]]
 file = "mods/diegesis.pw.toml"
 hash = "8c050f83a1fc61e38f711aca948393afca92c3376123556f271090c7d87f15f1"
-metafile = true
-
-[[files]]
-file = "mods/do-a-barrel-roll.pw.toml"
-hash = "357fc63b2336016f65bb62fb6d7eba537c58327dd6ad012b0bac49d71bfcdd0e"
 metafile = true
 
 [[files]]
