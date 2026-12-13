@@ -379,6 +379,11 @@ hash = "6e001507dae500b18d597552bace8a3cb7f3a6323108b3b476bbb3a899d155d5"
 metafile = true
 
 [[files]]
+file = "mods/toms-storage-fabric.pw.toml"
+hash = "898495fcd05be2260c552cfa68c96409f06451109d07e4557737ce379a9ebd66"
+metafile = true
+
+[[files]]
 file = "mods/trinkets-updated.pw.toml"
 hash = "e42d9b9488b43a065f5e1aafd4e8802a42568a9be4737888ba8d6b2af7a7c500"
 metafile = true
