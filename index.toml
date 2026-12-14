@@ -94,6 +94,11 @@ hash = "e8188474f919c306604474c3c4598b6ba32c264d32ae844ab58430cbf56e9582"
 metafile = true
 
 [[files]]
+file = "mods/cc-tweaked.pw.toml"
+hash = "e01305bb87545e030dd787d58db19f4d7fb2f7979675518529d0d4004e5f023b"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "87e6ee2940d55a8d8f4ccd7dc8ff2a31f434e9acbeb5b50244107bc6d38bae30"
 metafile = true
