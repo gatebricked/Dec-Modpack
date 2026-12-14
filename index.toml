@@ -134,6 +134,10 @@ hash = "21bd1f83f97610348e3ac8522d15c3d227d395f62ae8e74ddb6f85522b22b74b"
 metafile = true
 
 [[files]]
+file = "mods/dec-laser-power-1.0.0.jar"
+hash = "1e369d540eb3dbbcd3e4b503483d2cee921a028e852e94f060abc25a81892deb"
+
+[[files]]
 file = "mods/diegesis.pw.toml"
 hash = "8c050f83a1fc61e38f711aca948393afca92c3376123556f271090c7d87f15f1"
 metafile = true
