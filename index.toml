@@ -74,11 +74,6 @@ hash = "c16d0f957db8a2258f197438b9c00ca7b1fdde514ac8e5cf2a0b32d1fcfad631"
 metafile = true
 
 [[files]]
-file = "mods/bobby.pw.toml"
-hash = "7412c982b4fb5331fdceec4edc1d26746e4c62fbda5bad1f8789ed5e27d7adbb"
-metafile = true
-
-[[files]]
 file = "mods/bosses-of-mass-destruction-fabric-unofficial-port.pw.toml"
 hash = "5f5110def77b1bafdcc0f4c6082e512304adb65bd3bb68d471ff5d43cbad9695"
 metafile = true
@@ -383,6 +378,11 @@ metafile = true
 [[files]]
 file = "mods/spell-power.pw.toml"
 hash = "002f1f92385651537d60bbcb2928486a40c6843ef9ae8aae4a53ef19bfe91e0f"
+metafile = true
+
+[[files]]
+file = "mods/spore-nexus.pw.toml"
+hash = "789ba3c258d0829962244b162b0ab44d15ab836989f54042c313e8433c2e4b05"
 metafile = true
 
 [[files]]

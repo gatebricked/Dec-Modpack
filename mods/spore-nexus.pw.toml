@@ -1,0 +1,13 @@
+name = "Spore Nexus"
+filename = "sporenexus-fabric-1.1-26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/V8m0gnUN/versions/gDGqxS5P/sporenexus-fabric-1.1-26.3.jar"
+hash-format = "sha512"
+hash = "01b5f9c9f8d0cd648e71dd1e8095cdcf61782fdc8ceed4f9e9951e046d8c7ab712eb9e6c47e86b9d7b1c6a0f5b93df1fb0449bb5bafa211392faca44f6a85994"
+
+[update]
+[update.modrinth]
+mod-id = "V8m0gnUN"
+version = "gDGqxS5P"
