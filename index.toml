@@ -463,7 +463,7 @@ metafile = true
 
 [[files]]
 file = "mods/winter-world.pw.toml"
-hash = "c3cbd0fefbe8880a13c972e6476ffde64150d84ce9355c087a7b7e9407de3356"
+hash = "d7e046a4c9ad3ca639721857b925e7c7ecc70529a1f5979c09d793289d669769"
 metafile = true
 
 [[files]]
