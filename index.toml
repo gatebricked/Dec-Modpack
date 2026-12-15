@@ -17,11 +17,6 @@ file = "mods/abyss-hud-fix-1.0.0.jar"
 hash = "ed75ca66f24a6b34a4f3f2c3aa156f879a5cfd7097851898abc0b87298917279"
 
 [[files]]
-file = "mods/adventure-bags.pw.toml"
-hash = "66c0bac427671024a8c00c294b5521b72017a022e5ed16358bfbf2e6bd66eb36"
-metafile = true
-
-[[files]]
 file = "mods/ambient-creatures.pw.toml"
 hash = "d668ddacdf22d49500265764503b43893ebfdbc5a4b390253dec29392e86cdd3"
 metafile = true
