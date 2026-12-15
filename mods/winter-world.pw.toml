@@ -3,12 +3,6 @@ filename = "winterworld.jar"
 side = "client"
 
 [download]
+url = "https://gatebricked.github.io/Dec-Modpack/hosted-mods/winterworld.jar"
 hash-format = "sha1"
 hash = "9cfe47c32e2a57be413c3cd744e7cf37612ee098"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 10156504
-project-id = 1862877
-
