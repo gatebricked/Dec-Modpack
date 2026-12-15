@@ -462,6 +462,11 @@ hash = "87b5901b49be0525b96a429a5ee6b1c37652b361c2367a406c591758e234244c"
 metafile = true
 
 [[files]]
+file = "mods/winter-world.pw.toml"
+hash = "e36461ec5fbbdcd347853f129c9fdc20a3a6dc44b1e091fcb9e4b2914a17aab6"
+metafile = true
+
+[[files]]
 file = "mods/wizards.pw.toml"
 hash = "b867ee615484c70ac24ff333d37b13f6c6f990fe6c20d39e5fd551f5dc8238b6"
 metafile = true
