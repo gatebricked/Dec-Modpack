@@ -1,0 +1,13 @@
+name = "Pollution of the Realms"
+filename = "adpother-26.3.0.2-fabric-build.0152.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SN8xUUfR/versions/bzioWbum/adpother-26.3.0.2-fabric-build.0152.jar"
+hash-format = "sha512"
+hash = "372d1d0c0394c44e991b65a7e2cb6f6338d338ca15c04b724d081710144c658865d23609fed95f11e4cd8ed9fcf3cf5e283c7102380398a3bfdd3484a35c6610"
+
+[update]
+[update.modrinth]
+mod-id = "SN8xUUfR"
+version = "bzioWbum"

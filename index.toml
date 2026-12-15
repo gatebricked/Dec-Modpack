@@ -5,6 +5,14 @@ file = ".nojekyll"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "config/adpother/Impacts/livings.cfg"
+hash = "f51a042084744173e0867247650f9b2ac0486fd43809d3b9ed1ddd2a10a51aec"
+
+[[files]]
+file = "config/adpother/Pollutants/neurotoxin.cfg"
+hash = "8115b5a6077ea924df23fbc9e000430672a7c2343479ffdaa260c6b9d19ecb14"
+
+[[files]]
 file = "mods/abyss-hud-fix-1.0.0.jar"
 hash = "ed75ca66f24a6b34a4f3f2c3aa156f879a5cfd7097851898abc0b87298917279"
 
@@ -146,6 +154,14 @@ file = "mods/dec-laser-power-1.0.0.jar"
 hash = "1e369d540eb3dbbcd3e4b503483d2cee921a028e852e94f060abc25a81892deb"
 
 [[files]]
+file = "mods/dec-neurotoxin-assets-1.0.0.jar"
+hash = "759286f5d22c3d0c3185c75326d7552b2ff7e0fed90db0bf7ecb215406a14818"
+
+[[files]]
+file = "mods/dec-neurotoxin-machines-1.0.0.jar"
+hash = "ac7295f41395702e928129523b1aad798678ffe97aa775339ce11ec97b05da17"
+
+[[files]]
 file = "mods/diegesis.pw.toml"
 hash = "8c050f83a1fc61e38f711aca948393afca92c3376123556f271090c7d87f15f1"
 metafile = true
@@ -178,6 +194,16 @@ metafile = true
 [[files]]
 file = "mods/ferritecore-fabric.pw.toml"
 hash = "9ca046d9f6700d5af540f3d557eb356d5c8c5bc1007e6fe957168f7d4638c3c4"
+metafile = true
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "3eb12471fce0aadbda432f7fd5ba4e2120e0e0ebbb3663eea756a17ec0254407"
+metafile = true
+
+[[files]]
+file = "mods/forgeendertech.pw.toml"
+hash = "81eafc43ef8d8d9d39e9001438357ac8c63e66333aae87c0d8524c92ee5f8bb7"
 metafile = true
 
 [[files]]
@@ -303,6 +329,11 @@ metafile = true
 [[files]]
 file = "mods/player-animation-library.pw.toml"
 hash = "e1d10aeadc208dbfa1522e6b1de7e9cbfac45091acad2522b712c4ab5952bd25"
+metafile = true
+
+[[files]]
+file = "mods/pollution-of-the-realms.pw.toml"
+hash = "14416cd8a180b5682b84fbae36a6a187ef3fc704a49cba66c6efdc1826c642f4"
 metafile = true
 
 [[files]]
