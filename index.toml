@@ -102,6 +102,16 @@ hash = "e01305bb87545e030dd787d58db19f4d7fb2f7979675518529d0d4004e5f023b"
 metafile = true
 
 [[files]]
+file = "mods/christmas-dweller.pw.toml"
+hash = "47d32e63153d122255b5303dc07a108a7c0326e3b1265d1ee1a6ebd28cbcfba0"
+metafile = true
+
+[[files]]
+file = "mods/christmas-furnishing-xmas-furniture-decoration.pw.toml"
+hash = "cc87800fe7cd097d6f7e9807bcc51a57dc63382cbd63674dd3fff3e4979b5b8d"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "87e6ee2940d55a8d8f4ccd7dc8ff2a31f434e9acbeb5b50244107bc6d38bae30"
 metafile = true
@@ -162,8 +172,13 @@ file = "mods/dec-neurotoxin-machines-1.0.0.jar"
 hash = "ac7295f41395702e928129523b1aad798678ffe97aa775339ce11ec97b05da17"
 
 [[files]]
+file = "mods/deck-the-fir.pw.toml"
+hash = "1ab0358c20686c5dd650f4abc02348bd68251acb930d2f02a073b6c6eac2b820"
+metafile = true
+
+[[files]]
 file = "mods/diegesis.pw.toml"
-hash = "8c050f83a1fc61e38f711aca948393afca92c3376123556f271090c7d87f15f1"
+hash = "1c9a5e37eac3714e87c2bfe2c24dfc1399cc14d38e6e83fb84a24f4328940e0a"
 metafile = true
 
 [[files]]

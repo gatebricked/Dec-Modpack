@@ -1,0 +1,13 @@
+name = "Deck the Fir"
+filename = "deck_the_fir-fabric-26.3-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9b7d73377c0d177dcf3f6b09b99b443544a7aca8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10211599
+project-id = 1866910

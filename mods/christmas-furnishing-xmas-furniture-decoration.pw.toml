@@ -1,0 +1,13 @@
+name = "Christmas Furnishing — Xmas Furniture & Decoration"
+filename = "christmasfurnishings-26.3-0.1.9-multiloader.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3fabd485f501250522781832f2d5bb9c03515909"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10292082
+project-id = 1873155
