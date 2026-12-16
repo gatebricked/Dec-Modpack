@@ -181,11 +181,6 @@ hash = "3eb12471fce0aadbda432f7fd5ba4e2120e0e0ebbb3663eea756a17ec0254407"
 metafile = true
 
 [[files]]
-file = "mods/from-the-fog.pw.toml"
-hash = "13c752102dfd834ad77b9fb344d700b959d12db8c59a835edbfd28afacc3eefa"
-metafile = true
-
-[[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "6419d3d42aa720b9896dfd1b279f7f3c50a468e053acbd8f95ba2d4500ef221a"
 metafile = true
