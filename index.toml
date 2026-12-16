@@ -62,11 +62,6 @@ hash = "47947d58f46260288bbb43e1bf16664f40b8595cd4226d9b029be3bc7b1754f3"
 metafile = true
 
 [[files]]
-file = "mods/better-fishing-system.pw.toml"
-hash = "f212b4c857b039242819cdb671967249a244d8ed3f689a977947ac88153a73ea"
-metafile = true
-
-[[files]]
 file = "mods/betterend.pw.toml"
 hash = "c16d0f957db8a2258f197438b9c00ca7b1fdde514ac8e5cf2a0b32d1fcfad631"
 metafile = true
