@@ -17,18 +17,8 @@ file = "mods/abyss-hud-fix-1.0.0.jar"
 hash = "ed75ca66f24a6b34a4f3f2c3aa156f879a5cfd7097851898abc0b87298917279"
 
 [[files]]
-file = "mods/ambient-creatures.pw.toml"
-hash = "d668ddacdf22d49500265764503b43893ebfdbc5a4b390253dec29392e86cdd3"
-metafile = true
-
-[[files]]
 file = "mods/ambientsounds.pw.toml"
 hash = "a92a29e6d3a5371991668a81a68145f2f049472af1c93cd2e80d21f66482c0cf"
-metafile = true
-
-[[files]]
-file = "mods/antos.pw.toml"
-hash = "75857b10ddddc0846aded83aecda47ba8414e2ebfae5161da836ca7708a2cafc"
 metafile = true
 
 [[files]]
@@ -99,11 +89,6 @@ metafile = true
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "e01305bb87545e030dd787d58db19f4d7fb2f7979675518529d0d4004e5f023b"
-metafile = true
-
-[[files]]
-file = "mods/christmas-dweller.pw.toml"
-hash = "47d32e63153d122255b5303dc07a108a7c0326e3b1265d1ee1a6ebd28cbcfba0"
 metafile = true
 
 [[files]]
@@ -259,11 +244,6 @@ metafile = true
 [[files]]
 file = "mods/immersive-melodies-higher.pw.toml"
 hash = "e105b949af0d2c52519f9e8ce4bdba7df347051c39ddf7b680052e850ca1132c"
-metafile = true
-
-[[files]]
-file = "mods/immersive-storms.pw.toml"
-hash = "ddb7e5a117a0e9a98639d01e50173983488d0cbc54def4a8d375bb46c55cc2dc"
 metafile = true
 
 [[files]]
