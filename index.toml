@@ -5,6 +5,10 @@ file = ".nojekyll"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "licenses/Cubism-LICENSE.txt"
+hash = "d4ef34c25d319a4771569977e8b7a078c3f9cf50a836a5e2f278017c318b3550"
+
+[[files]]
 file = "mods/abyss-hud-fix-1.0.0.jar"
 hash = "ed75ca66f24a6b34a4f3f2c3aa156f879a5cfd7097851898abc0b87298917279"
 
@@ -114,9 +118,8 @@ hash = "74541c4719d2a946aa15984f528be8aedde8677e326c6960df35d5675503dce7"
 metafile = true
 
 [[files]]
-file = "mods/cubism.pw.toml"
-hash = "ab38d4c210cb7fbe89d24bad58f6d884d738427948e8eecdf8d4cb1e3bba87fc"
-metafile = true
+file = "mods/cubism-0.2.0-decfix.jar"
+hash = "478244f59ce395689904b4905f5e48245faf2a18ed90cecee99fe6013b5a3d9e"
 
 [[files]]
 file = "mods/custom-portals.pw.toml"
@@ -134,6 +137,10 @@ hash = "9205db06dd2bc2da5eaa76d31eb9d0ec580f056bcc88f3fdaec3dd84b6fa14a1"
 [[files]]
 file = "mods/dec-laser-power-1.0.0.jar"
 hash = "1e369d540eb3dbbcd3e4b503483d2cee921a028e852e94f060abc25a81892deb"
+
+[[files]]
+file = "mods/dec-void-blossom-fix-1.1.0.jar"
+hash = "b0560b75b6d2f31f78b16641ada7b6589787bbfbcd33eae1e4ca2301462487ab"
 
 [[files]]
 file = "mods/deck-the-fir.pw.toml"
