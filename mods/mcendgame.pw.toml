@@ -1,0 +1,13 @@
+name = "MCEndgame"
+filename = "MCEndgame-1.9.0-26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5bd1d2d44ce1d5868b7e2c64d204f320c84f6d72"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10323678
+project-id = 1510199

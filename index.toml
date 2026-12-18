@@ -73,6 +73,11 @@ hash = "93ab1fcd2d66e66a530fbd4061ceec1e4c12e8024d25c45f2c9f559c0747f808"
 metafile = true
 
 [[files]]
+file = "mods/camerapture.pw.toml"
+hash = "635ce056598c02080a0726d4179394dd0c3843486def18e67ed4e53d82fe0ebf"
+metafile = true
+
+[[files]]
 file = "mods/cardinal-components-api.pw.toml"
 hash = "e8188474f919c306604474c3c4598b6ba32c264d32ae844ab58430cbf56e9582"
 metafile = true
@@ -139,6 +144,10 @@ file = "mods/dec-laser-power-1.0.0.jar"
 hash = "1e369d540eb3dbbcd3e4b503483d2cee921a028e852e94f060abc25a81892deb"
 
 [[files]]
+file = "mods/dec-ring-finisher-quiet-1.0.0.jar"
+hash = "1167f08bf15791a04dcc7120c353d6066159d2c7a1c760c2a5f6c1a9e6428c87"
+
+[[files]]
 file = "mods/dec-void-blossom-fix-1.1.0.jar"
 hash = "b0560b75b6d2f31f78b16641ada7b6589787bbfbcd33eae1e4ca2301462487ab"
 
@@ -155,6 +164,11 @@ metafile = true
 [[files]]
 file = "mods/dungeon-and-taverns.pw.toml"
 hash = "e8a7d45ae862e771ec046dc43c23615e49205420a91d6c7fc53e1d705e502a6e"
+metafile = true
+
+[[files]]
+file = "mods/emc-ragdolls.pw.toml"
+hash = "c971b00bf792ad68bfc58566cb4d55483f2aa4c14e39cc6564c5edc0acc99c01"
 metafile = true
 
 [[files]]
@@ -258,6 +272,11 @@ hash = "433e8ac3d35b7ab88fbd683846145f7e1ebdf009202c7c050cf606029e04a2e3"
 metafile = true
 
 [[files]]
+file = "mods/mcendgame.pw.toml"
+hash = "253e59098b5bc9cb70dfa7eb21eac6e7a8614111baabe901c0c3ebd52ecef32c"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "5e642bbc5832ee938253f84342e5804f8133fe7169ea75e1ebd2cdb5c19922aa"
 metafile = true
@@ -280,6 +299,11 @@ metafile = true
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "353e7e6605f04764a8fc7f18d7e1833ffd23301f23509a85482654f467fb696f"
+metafile = true
+
+[[files]]
+file = "mods/orderup.pw.toml"
+hash = "684de93800f3f8fa59c366d686a224ef750d895cad657818169dfbb52de9ce3b"
 metafile = true
 
 [[files]]
