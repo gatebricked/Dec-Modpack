@@ -53,7 +53,7 @@ metafile = true
 
 [[files]]
 file = "mods/bclib.pw.toml"
-hash = "548fdaaa714e91e8f5ee7f525e6ac3bb303018958314f65b74406b27de2d21df"
+hash = "fae3406c549fc1a6d422b419c06c2bab319e6831a30b1a0482e85b5b28271255"
 metafile = true
 
 [[files]]
@@ -64,6 +64,11 @@ metafile = true
 [[files]]
 file = "mods/betterend.pw.toml"
 hash = "c16d0f957db8a2258f197438b9c00ca7b1fdde514ac8e5cf2a0b32d1fcfad631"
+metafile = true
+
+[[files]]
+file = "mods/betternether.pw.toml"
+hash = "f73ef008c6f52a767a7f47a77caf52f665d4a95dd0f46352ca12151270de6b6b"
 metafile = true
 
 [[files]]
