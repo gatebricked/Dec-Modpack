@@ -5,6 +5,10 @@ file = ".nojekyll"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "config/emiliomancos_ragdoll.json"
+hash = "b15ac3219ea274bdf37dd9774de45957a6972c477aa142a58f7a315b74aee14b"
+
+[[files]]
 file = "licenses/Cubism-LICENSE.txt"
 hash = "d4ef34c25d319a4771569977e8b7a078c3f9cf50a836a5e2f278017c318b3550"
 
