@@ -5,10 +5,6 @@ file = ".nojekyll"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "config/emiliomancos_ragdoll.json"
-hash = "b15ac3219ea274bdf37dd9774de45957a6972c477aa142a58f7a315b74aee14b"
-
-[[files]]
 file = "licenses/Cubism-LICENSE.txt"
 hash = "d4ef34c25d319a4771569977e8b7a078c3f9cf50a836a5e2f278017c318b3550"
 
@@ -184,11 +180,6 @@ hash = "e8a7d45ae862e771ec046dc43c23615e49205420a91d6c7fc53e1d705e502a6e"
 metafile = true
 
 [[files]]
-file = "mods/emc-ragdolls.pw.toml"
-hash = "c971b00bf792ad68bfc58566cb4d55483f2aa4c14e39cc6564c5edc0acc99c01"
-metafile = true
-
-[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "de2e449e1257069f5b9570c66c52e30767b498c5722971a9f75a057794114d03"
 metafile = true
@@ -341,6 +332,11 @@ metafile = true
 [[files]]
 file = "mods/player-animation-library.pw.toml"
 hash = "e1d10aeadc208dbfa1522e6b1de7e9cbfac45091acad2522b712c4ab5952bd25"
+metafile = true
+
+[[files]]
+file = "mods/polymorph_plus.pw.toml"
+hash = "67777077790fbce808bd5a45b3c69731fbe25a131c85b0131372a7d992fcf2d2"
 metafile = true
 
 [[files]]
