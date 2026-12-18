@@ -148,6 +148,14 @@ file = "mods/dec-laser-power-1.0.0.jar"
 hash = "1e369d540eb3dbbcd3e4b503483d2cee921a028e852e94f060abc25a81892deb"
 
 [[files]]
+file = "mods/dec-orderup-fix-1.0.0.jar"
+hash = "0862d74fa4ebc23abdf5ba4069c865266b05bb98d971dece2ff91746858bea93"
+
+[[files]]
+file = "mods/dec-orderup-food-fix-1.0.0.jar"
+hash = "52b6baacd526dd9e295a6310bc759e93bce2cf273ca712033485fdac851350a8"
+
+[[files]]
 file = "mods/dec-ring-finisher-quiet-1.0.0.jar"
 hash = "1167f08bf15791a04dcc7120c353d6066159d2c7a1c760c2a5f6c1a9e6428c87"
 
