@@ -118,6 +118,16 @@ hash = "7cfe72458336a574a9a7821d685e5d2f6c710d9e075450ff7fc09934d858ae04"
 metafile = true
 
 [[files]]
+file = "mods/create-fly-server.pw.toml"
+hash = "682ef7b0476388931c4e166b69523ab36735b7559a53750ff5ac1ea6de5fd6c6"
+metafile = true
+
+[[files]]
+file = "mods/create-fly.pw.toml"
+hash = "75f6e38a754e435c87c79e7041555661c3c1828641b54f890c2916cd45e2ccb9"
+metafile = true
+
+[[files]]
 file = "mods/creativecore.pw.toml"
 hash = "365fa2b2486e6e4af738811305454f42690d4944e4d7be43f336347e467acadc"
 metafile = true
