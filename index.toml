@@ -5,6 +5,18 @@ file = ".nojekyll"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "config/sporenexus/custom_mushrooms.json"
+hash = "9f83c4c1650c5fe0d0d06a356620ab0a8f82687f2b8899d7ddadfbc47f54e820"
+
+[[files]]
+file = "config/sporenexus/textures/zinc_cap.png"
+hash = "4d55f7695a008ea5a8ab4774d3794d99b35da5a9bbe528d9b8e2423dd7ee8798"
+
+[[files]]
+file = "config/sporenexus/textures/zinc_fragments.png"
+hash = "5bf4dae0277cbdd7e6840be5440404c33bce63d42c05fe043a4b47ceb2aba7a8"
+
+[[files]]
 file = "licenses/Cubism-LICENSE.txt"
 hash = "d4ef34c25d319a4771569977e8b7a078c3f9cf50a836a5e2f278017c318b3550"
 

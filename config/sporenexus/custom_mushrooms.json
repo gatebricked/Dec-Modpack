@@ -1,0 +1,23 @@
+{
+    "mushrooms":  [
+                      {
+                          "id":  "zinc",
+                          "name":  "Zinc",
+                          "fragment_result":  "create:zinc_ingot",
+                          "fragment_count":  1,
+                          "growth_ticks":  1800,
+                          "altar":  {
+                                        "mushroom_input":  "sporenexus:mineral_fungus",
+                                        "resource_input":  "create:zinc_nugget",
+                                        "secondary_input":  "sporenexus:mineral_quartz"
+                                    },
+                          "mutations":  [
+                                            {
+                                                "parent_a":  "iron",
+                                                "parent_b":  "clay",
+                                                "chance":  0.06
+                                            }
+                                        ]
+                      }
+                  ]
+}
