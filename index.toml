@@ -175,8 +175,8 @@ file = "mods/dec-orderup-fix-1.0.0.jar"
 hash = "0862d74fa4ebc23abdf5ba4069c865266b05bb98d971dece2ff91746858bea93"
 
 [[files]]
-file = "mods/dec-orderup-food-fix-1.0.0.jar"
-hash = "52b6baacd526dd9e295a6310bc759e93bce2cf273ca712033485fdac851350a8"
+file = "mods/dec-orderup-food-fix-1.1.0.jar"
+hash = "d8f2a2ef6a225b2716d401e0bd235b1614349ee84d7871edcd49602f0e46c576"
 
 [[files]]
 file = "mods/dec-ring-finisher-quiet-1.0.0.jar"
@@ -272,6 +272,11 @@ hash = "b2a1c6d311edb354064ded1c069e395e35911b55b4c753401c570781106b76bc"
 metafile = true
 
 [[files]]
+file = "mods/jamlib.pw.toml"
+hash = "0740632b9c855fa3df5fecf109a646af2db1e8feacbb55d45389b205d6449fab"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "4a8832620de6f65d5147b2f128227e1b3f02988674575014904b71c71533f4f1"
 metafile = true
@@ -314,6 +319,11 @@ metafile = true
 [[files]]
 file = "mods/minevegas-casino.pw.toml"
 hash = "64a87dde3b0d4062452ed3ac001fcc833cb1938aad2d45f2660934a74076afe6"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-mvus.pw.toml"
+hash = "f68c04f2c9e9b86df2d9179e2a394b6e3974cf666aec7daa533c352f725c7042"
 metafile = true
 
 [[files]]
@@ -374,6 +384,11 @@ metafile = true
 [[files]]
 file = "mods/relics-rpg.pw.toml"
 hash = "76ed624500f35d68e413568bc92b152f1006aa87bbbb1cb6b177bf42e913bc13"
+metafile = true
+
+[[files]]
+file = "mods/rightclickharvest.pw.toml"
+hash = "66b00095504f998b25697b80fa86f01029399fd6d4ac20c12cd4376d9c08ec1d"
 metafile = true
 
 [[files]]
