@@ -1,8 +1,0 @@
-name = "Winter World"
-filename = "winterworld.jar"
-side = "client"
-
-[download]
-url = "https://gatebricked.github.io/Dec-Modpack/hosted-mods/winterworld-decfix1.jar"
-hash-format = "sha1"
-hash = "061963a0d3b53a11a4f057da89402be931234d2d"
