@@ -1,0 +1,13 @@
+name = "Keybindery"
+filename = "keybindery-1.5.0+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ufxx9AC2/versions/q3I0ROmg/keybindery-1.5.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "6a2e7a183f0f0580ea7b2449c4a356e2d203396fcef87a0e116b27fc6bf52e875f5a6c97445ee573e8d68c6fb2dde8ccd10bfed664352e10c55fc1965275d644"
+
+[update]
+[update.modrinth]
+mod-id = "Ufxx9AC2"
+version = "q3I0ROmg"

@@ -100,6 +100,11 @@ hash = "e8188474f919c306604474c3c4598b6ba32c264d32ae844ab58430cbf56e9582"
 metafile = true
 
 [[files]]
+file = "mods/carry-on.pw.toml"
+hash = "c6e95131fdb55eabf0f9d46ce84e495d4d557ceb191cee2d3c125bb09964f93d"
+metafile = true
+
+[[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "e01305bb87545e030dd787d58db19f4d7fb2f7979675518529d0d4004e5f023b"
 metafile = true
@@ -122,11 +127,6 @@ metafile = true
 [[files]]
 file = "mods/combat-roll.pw.toml"
 hash = "9240def6a1a3ebb3d93d670c105e9d2a7235c6f0ebb575cb8d4c07fe5ec2d966"
-metafile = true
-
-[[files]]
-file = "mods/controlling.pw.toml"
-hash = "7cfe72458336a574a9a7821d685e5d2f6c710d9e075450ff7fc09934d858ae04"
 metafile = true
 
 [[files]]
@@ -257,6 +257,11 @@ hash = "4802bb9921c9599ec9087a01d208dad1a42b88792d56fd81435693efbf720e02"
 metafile = true
 
 [[files]]
+file = "mods/hotbar-pockets.pw.toml"
+hash = "a5761f888f07977ac4f64c322f18ee8c92e8941ef996f4f9d3605c5a22895930"
+metafile = true
+
+[[files]]
 file = "mods/howling-werewolf.pw.toml"
 hash = "7a4d8d0812cfcfd55ce36502c2df1437e284563716c502844d1954719803c1f3"
 metafile = true
@@ -277,6 +282,11 @@ hash = "e105b949af0d2c52519f9e8ce4bdba7df347051c39ddf7b680052e850ca1132c"
 metafile = true
 
 [[files]]
+file = "mods/inventory-plus-trevlar.pw.toml"
+hash = "a7bf03816cf50cb7bb8f9186ec5ea3a3081ad48446f407d7cdf0c1dd78cb8547"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "b2a1c6d311edb354064ded1c069e395e35911b55b4c753401c570781106b76bc"
 metafile = true
@@ -294,6 +304,11 @@ metafile = true
 [[files]]
 file = "mods/jewelry.pw.toml"
 hash = "b54b52e6c48e715e5defd8181a72a9a1234e7425d50b2923b65e380a22d5a1ed"
+metafile = true
+
+[[files]]
+file = "mods/keybindery.pw.toml"
+hash = "8b8a5c3a1a89373c31cbdfe79e370b705064e1ee2831d1347c52f6793bcdfa70"
 metafile = true
 
 [[files]]
@@ -319,6 +334,11 @@ metafile = true
 [[files]]
 file = "mods/mcendgame.pw.toml"
 hash = "253e59098b5bc9cb70dfa7eb21eac6e7a8614111baabe901c0c3ebd52ecef32c"
+metafile = true
+
+[[files]]
+file = "mods/menukit.pw.toml"
+hash = "046e313a149b67b3c10c283bea032e88a9ec329ad0ff9737c80fca76597a0eb4"
 metafile = true
 
 [[files]]
@@ -444,6 +464,11 @@ metafile = true
 [[files]]
 file = "mods/skill-tree.pw.toml"
 hash = "9e3e7053518793eaa1cbb744fb69a03497661c2510315a7a947609d100f2e2ff"
+metafile = true
+
+[[files]]
+file = "mods/slotkit.pw.toml"
+hash = "ab73b466a6d2ad86df6f500f0fb830f4a407bc882eb99545b40eada8ba972721"
 metafile = true
 
 [[files]]

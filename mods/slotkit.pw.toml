@@ -1,0 +1,13 @@
+name = "SlotKit"
+filename = "slotkit-2.3.0+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xQUBXV8I/versions/8kWogQea/slotkit-2.3.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "4e4d78b5fab3ff4b52c9f24bf5dd746a672f42d66a3310a06bdf50cc92f209811fda8b81a44e7d2df3dc9fd1e3e7128986e4285645489b99d341cca61d53bbc7"
+
+[update]
+[update.modrinth]
+mod-id = "xQUBXV8I"
+version = "8kWogQea"

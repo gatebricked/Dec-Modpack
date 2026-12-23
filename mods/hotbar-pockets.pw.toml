@@ -1,0 +1,13 @@
+name = "Hotbar Pockets"
+filename = "hotbar-pockets-2.1.1+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ETvEZKh9/versions/cZCT5XwO/hotbar-pockets-2.1.1%2B26.3.jar"
+hash-format = "sha512"
+hash = "4a386abd9c2a1c45b68f3139f1281bf191807a76d01b1af87e3e101d0901b9ee69d0ffa104aa731fbd9557c2b1c03910233ae03cc7cea6ff535c8c13633863f3"
+
+[update]
+[update.modrinth]
+mod-id = "ETvEZKh9"
+version = "cZCT5XwO"

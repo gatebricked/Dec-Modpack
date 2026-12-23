@@ -1,0 +1,13 @@
+name = "Inventory Plus"
+filename = "inventory-plus-3.3.2+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZeMbvaXz/versions/357qrDBo/inventory-plus-3.3.2%2B26.3.jar"
+hash-format = "sha512"
+hash = "c14ee27667db86d7b05cb20866acd070da2c0f2c729a8ea57c048323a40067cd07f1dd68ad93318e7ec9a20d9963a6507a1fa8fe420b752a6b7af94ad9dff91a"
+
+[update]
+[update.modrinth]
+mod-id = "ZeMbvaXz"
+version = "357qrDBo"

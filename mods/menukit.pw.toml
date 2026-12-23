@@ -1,0 +1,13 @@
+name = "MenuKit"
+filename = "menukit-7.5.0+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3vGajyPr/versions/53cR7b6v/menukit-7.5.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "adde263bea29cc96475415bf2fcf3ba2460ad10f01ddfe20d7e27c447b1d3f19e9f2e2015c3f633c0261dc4a66674bf79ec9568c029d78af404cf7745637577e"
+
+[update]
+[update.modrinth]
+mod-id = "3vGajyPr"
+version = "53cR7b6v"
