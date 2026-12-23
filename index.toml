@@ -130,6 +130,16 @@ hash = "7cfe72458336a574a9a7821d685e5d2f6c710d9e075450ff7fc09934d858ae04"
 metafile = true
 
 [[files]]
+file = "mods/create-dragons-plus-fly.pw.toml"
+hash = "1fbb776098c232ad4d71a980a71a274846848a1abec072237ca78800d866debc"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantment-industry-fly.pw.toml"
+hash = "302ef52b0b75da90deaa1a596da044c8b23d65a5436667ba4ab3daee69e16f28"
+metafile = true
+
+[[files]]
 file = "mods/create-fly-server.pw.toml"
 hash = "682ef7b0476388931c4e166b69523ab36735b7559a53750ff5ac1ea6de5fd6c6"
 metafile = true

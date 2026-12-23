@@ -1,0 +1,13 @@
+name = "Create: Dragons Plus Fly"
+filename = "create-dragons-plus-fly-26.3-1.11.4-p3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a7db30bfdc9ebc1cdc6d73f542cc5fe8d3ef7851"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10384311
+project-id = 1679777

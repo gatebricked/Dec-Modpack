@@ -1,0 +1,13 @@
+name = "Create: Enchantment Industry Fly"
+filename = "create-enchantment-industry-fly-26.3-2.5.2-p3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4ef2014938aef6236d9d8b2733edc803522f804b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10384361
+project-id = 1679400
