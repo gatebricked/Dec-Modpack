@@ -1,0 +1,13 @@
+name = "Create: Tuff Enough"
+filename = "tuffenough-1.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4xloSsBS/versions/P996g5Sj/tuffenough-1.3.0.jar"
+hash-format = "sha512"
+hash = "da20793939763d9243e71a12328ef1cd0b658d48d015ccb1909ea56ce193d04de25411864fb42aa594ba68d7c7855853e1c1c59fb8f9e528d6d6b2f17e96c7d3"
+
+[update]
+[update.modrinth]
+mod-id = "4xloSsBS"
+version = "P996g5Sj"

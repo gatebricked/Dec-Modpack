@@ -140,6 +140,11 @@ hash = "302ef52b0b75da90deaa1a596da044c8b23d65a5436667ba4ab3daee69e16f28"
 metafile = true
 
 [[files]]
+file = "mods/create-fly-extra-recipes.pw.toml"
+hash = "aa945807c02a1af83b243270a15968bea15b8cafedeb25e92ecf8aa734fdbb2f"
+metafile = true
+
+[[files]]
 file = "mods/create-fly-server.pw.toml"
 hash = "682ef7b0476388931c4e166b69523ab36735b7559a53750ff5ac1ea6de5fd6c6"
 metafile = true
@@ -147,6 +152,11 @@ metafile = true
 [[files]]
 file = "mods/create-fly.pw.toml"
 hash = "75f6e38a754e435c87c79e7041555661c3c1828641b54f890c2916cd45e2ccb9"
+metafile = true
+
+[[files]]
+file = "mods/create-tuff-enough.pw.toml"
+hash = "6bb6bd42f661dc543fc12394060d3661a12b3b260ab81181849e85013a0333a0"
 metafile = true
 
 [[files]]
