@@ -50,6 +50,11 @@ hash = "a777f49cbc9a8659829b567c69c4b6785b44493f23745fcaf1728d0bb4be31e0"
 metafile = true
 
 [[files]]
+file = "mods/astras-trim-bonuses.pw.toml"
+hash = "265afd4dd3318dc9ad5ca3390a6b826dbfc484d699519767bf938fe9ed2f8eaf"
+metafile = true
+
+[[files]]
 file = "mods/automobility-unofficial-port.pw.toml"
 hash = "b33f6ef18e1f81fee17826edf13ff6f89d02ca5ac0763d88095472db5ea10629"
 metafile = true
@@ -179,6 +184,10 @@ hash = "21bd1f83f97610348e3ac8522d15c3d227d395f62ae8e74ddb6f85522b22b74b"
 metafile = true
 
 [[files]]
+file = "mods/dec-armor-trims-1.0.1.jar"
+hash = "b930e124723a5e4b718daceb110fe144d5d940c3350efea633cf97ab759a61d4"
+
+[[files]]
 file = "mods/dec-claymore-fix-1.0.0.jar"
 hash = "e73ede1ae908bdaf2a3760b43df49d42a352cbfe12340f3d1fe2d07469e5e88a"
 
@@ -259,6 +268,11 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "5caf0a64c682335c99e090de5dda9d9aecf8d7262d1add94ae38228ffe5c4746"
+metafile = true
+
+[[files]]
+file = "mods/glow-trims.pw.toml"
+hash = "c39ad3d6534e124a5291dcbaaf91025e255179314a01a4c9b3cb805151bb0b63"
 metafile = true
 
 [[files]]

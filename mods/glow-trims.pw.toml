@@ -1,0 +1,13 @@
+name = "Glow Trims"
+filename = "glow_trims-1.1+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3MBhOT2G/versions/gJoBKau1/glow_trims-1.1%2B26.3.jar"
+hash-format = "sha512"
+hash = "833ed50c22624907bc83efca7967a57a599ee23bfff1afa940e62d7406a3d6d04ddae2369eef5afa140f1ec295ced7573767536b4b54e84f34449e4d45703a26"
+
+[update]
+[update.modrinth]
+mod-id = "3MBhOT2G"
+version = "gJoBKau1"
