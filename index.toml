@@ -236,6 +236,11 @@ hash = "de2e449e1257069f5b9570c66c52e30767b498c5722971a9f75a057794114d03"
 metafile = true
 
 [[files]]
+file = "mods/explorers-compass.pw.toml"
+hash = "a3f8101518015354007d922f460306d264c1c776e1fdb7b9bdc2f5410e744aa2"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "f2e351c2b4718afe539ee57231dfedd0570099b9f2705a676c38b26ab7bd9037"
 metafile = true
@@ -391,6 +396,11 @@ hash = "a4606ad18e115235a813b47ac9de1eea4d8738721ea1889676adeee31db242c0"
 metafile = true
 
 [[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "8330797372113465cc3e3f46f48bf94929e5de75fab9ef95477f906fa407fd8c"
+metafile = true
+
+[[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "353e7e6605f04764a8fc7f18d7e1833ffd23301f23509a85482654f467fb696f"
 metafile = true
@@ -528,6 +538,11 @@ metafile = true
 [[files]]
 file = "mods/toms-storage-fabric.pw.toml"
 hash = "898495fcd05be2260c552cfa68c96409f06451109d07e4557737ce379a9ebd66"
+metafile = true
+
+[[files]]
+file = "mods/travelers-compass.pw.toml"
+hash = "56b418fa68fde55bc6573b22699eb29d5f34ac837db101ed9b01dec35ed4b54c"
 metafile = true
 
 [[files]]

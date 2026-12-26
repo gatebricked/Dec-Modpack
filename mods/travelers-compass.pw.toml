@@ -1,0 +1,13 @@
+name = "Traveler's Compass"
+filename = "travelerscompass-fabric-26.3-4.3.05.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WJLLirmC/versions/hl8NOnUY/travelerscompass-fabric-26.3-4.3.05.jar"
+hash-format = "sha512"
+hash = "caaa5f839ec07771a33dc88a86c922cc5e1caba9df3b6178e02bce987d029664505832b9c5667a6a5afc6f68d5644ecf8dad282c4a34f45f880b469acc4ead76"
+
+[update]
+[update.modrinth]
+mod-id = "WJLLirmC"
+version = "hl8NOnUY"
