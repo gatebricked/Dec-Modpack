@@ -105,11 +105,6 @@ hash = "e8188474f919c306604474c3c4598b6ba32c264d32ae844ab58430cbf56e9582"
 metafile = true
 
 [[files]]
-file = "mods/carry-on.pw.toml"
-hash = "c6e95131fdb55eabf0f9d46ce84e495d4d557ceb191cee2d3c125bb09964f93d"
-metafile = true
-
-[[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "e01305bb87545e030dd787d58db19f4d7fb2f7979675518529d0d4004e5f023b"
 metafile = true
@@ -286,11 +281,6 @@ hash = "4802bb9921c9599ec9087a01d208dad1a42b88792d56fd81435693efbf720e02"
 metafile = true
 
 [[files]]
-file = "mods/hotbar-pockets.pw.toml"
-hash = "a5761f888f07977ac4f64c322f18ee8c92e8941ef996f4f9d3605c5a22895930"
-metafile = true
-
-[[files]]
 file = "mods/howling-werewolf.pw.toml"
 hash = "7a4d8d0812cfcfd55ce36502c2df1437e284563716c502844d1954719803c1f3"
 metafile = true
@@ -308,11 +298,6 @@ metafile = true
 [[files]]
 file = "mods/immersive-melodies-higher.pw.toml"
 hash = "e105b949af0d2c52519f9e8ce4bdba7df347051c39ddf7b680052e850ca1132c"
-metafile = true
-
-[[files]]
-file = "mods/inventory-plus-trevlar.pw.toml"
-hash = "a7bf03816cf50cb7bb8f9186ec5ea3a3081ad48446f407d7cdf0c1dd78cb8547"
 metafile = true
 
 [[files]]
@@ -498,11 +483,6 @@ metafile = true
 [[files]]
 file = "mods/skill-tree.pw.toml"
 hash = "9e3e7053518793eaa1cbb744fb69a03497661c2510315a7a947609d100f2e2ff"
-metafile = true
-
-[[files]]
-file = "mods/slotkit.pw.toml"
-hash = "ab73b466a6d2ad86df6f500f0fb830f4a407bc882eb99545b40eada8ba972721"
 metafile = true
 
 [[files]]
