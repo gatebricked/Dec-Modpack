@@ -110,11 +110,6 @@ hash = "e01305bb87545e030dd787d58db19f4d7fb2f7979675518529d0d4004e5f023b"
 metafile = true
 
 [[files]]
-file = "mods/christmas-furnishing-xmas-furniture-decoration.pw.toml"
-hash = "cc87800fe7cd097d6f7e9807bcc51a57dc63382cbd63674dd3fff3e4979b5b8d"
-metafile = true
-
-[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "87e6ee2940d55a8d8f4ccd7dc8ff2a31f434e9acbeb5b50244107bc6d38bae30"
 metafile = true
@@ -213,11 +208,6 @@ hash = "1167f08bf15791a04dcc7120c353d6066159d2c7a1c760c2a5f6c1a9e6428c87"
 [[files]]
 file = "mods/dec-void-blossom-fix-1.1.0.jar"
 hash = "b0560b75b6d2f31f78b16641ada7b6589787bbfbcd33eae1e4ca2301462487ab"
-
-[[files]]
-file = "mods/deck-the-fir.pw.toml"
-hash = "1ab0358c20686c5dd650f4abc02348bd68251acb930d2f02a073b6c6eac2b820"
-metafile = true
 
 [[files]]
 file = "mods/diegesis.pw.toml"
