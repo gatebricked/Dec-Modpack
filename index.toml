@@ -186,6 +186,10 @@ file = "mods/dec-claymore-fix-1.0.0.jar"
 hash = "e73ede1ae908bdaf2a3760b43df49d42a352cbfe12340f3d1fe2d07469e5e88a"
 
 [[files]]
+file = "mods/dec-compatibility-1.0.1.jar"
+hash = "f13d5797cb96a7e908ce690be67184da1f7c31485b945c1e2fe719becb8f16b3"
+
+[[files]]
 file = "mods/dec-furniture-cache-fix-1.0.0.jar"
 hash = "9205db06dd2bc2da5eaa76d31eb9d0ec580f056bcc88f3fdaec3dd84b6fa14a1"
 
