@@ -145,6 +145,11 @@ hash = "682ef7b0476388931c4e166b69523ab36735b7559a53750ff5ac1ea6de5fd6c6"
 metafile = true
 
 [[files]]
+file = "mods/create-fly-steam-n-rails-continued.pw.toml"
+hash = "dc798f527d138aadc8a7ad5bbcad160a82491ef119ec1edf00aa6c47303726ef"
+metafile = true
+
+[[files]]
 file = "mods/create-fly.pw.toml"
 hash = "75f6e38a754e435c87c79e7041555661c3c1828641b54f890c2916cd45e2ccb9"
 metafile = true

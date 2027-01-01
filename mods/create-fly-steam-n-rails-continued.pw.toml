@@ -1,0 +1,13 @@
+name = "Create Fly: Steam 'n' Rails Continued"
+filename = "SNR.FLY-STABLE-1.5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/f20AygJv/versions/r2CCmgB4/SNR.FLY-STABLE-1.5.1.jar"
+hash-format = "sha512"
+hash = "314911504b6845ce9804613f10661e4c82120b9f7653ec19d546837fa03ea0f5e064f64aad045559ef41e49d6ba464660342dee17617d9e9a50dbfc5f970e662"
+
+[update]
+[update.modrinth]
+mod-id = "f20AygJv"
+version = "r2CCmgB4"
