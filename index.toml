@@ -509,6 +509,10 @@ hash = "789ba3c258d0829962244b162b0ab44d15ab836989f54042c313e8433c2e4b05"
 metafile = true
 
 [[files]]
+file = "mods/station-whistle-fix-1.0.0-test.1.jar"
+hash = "392f2249d9b337a23aada2225191c41b072515c8edcd905c42ac7aeba5b9bade"
+
+[[files]]
 file = "mods/structure-pool-api.pw.toml"
 hash = "fd729c18aec07621d1d031df33afc5890e61e4e067891afdeb5e4f7656a685f2"
 metafile = true
