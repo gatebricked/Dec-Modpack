@@ -429,6 +429,10 @@ hash = "701816ba4d71af891fbeecfd27a50f161ecfb99ef4c53eded5a1ce088a7a6610"
 metafile = true
 
 [[files]]
+file = "mods/railgate-1.0.0-test.9.jar"
+hash = "8443dff885a38d52d33f5933fc76ab0ba9830863eec27a5ac427705caa7cdaf8"
+
+[[files]]
 file = "mods/ranged-weapon-api.pw.toml"
 hash = "9285348757b49f322ea847efe3aad830f63d04cad97e157b3ab675fd8da23fea"
 metafile = true
